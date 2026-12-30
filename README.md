@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **非官方镜像 / Unofficial mirror**
+>
+> 本仓库是 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 的**非官方镜像**，仅用于方便中国大陆用户访问与分发。
+> - 上游（唯一官方来源）：**nextlevelbuilder/ui-ux-pro-max-skill**
+> - 原作者：**NextLevelBuilder**，许可协议 MIT，全部版权归上游作者所有，本镜像不主张任何权利。
+> - 本镜像可能落后于上游，更新由镜像维护者手动同步，不保证及时。
+> - **请优先使用上游仓库**；问题反馈与功能请求请提交到上游，不要提交到这里。
+>
+> This is an **unofficial mirror** of [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by NextLevelBuilder (MIT).
+> It exists only to make the project reachable from mainland China. It may lag behind upstream.
+> Please use the upstream repository and report issues there.
+
 # [UI UX Pro Max](https://uupm.cc)
 
 <p align="center">
